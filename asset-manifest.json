@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/mixriver/static/css/main.e62f7902.css",
+    "main.js": "/mixriver/static/js/main.4817134d.js",
+    "static/js/453.30f0ee23.chunk.js": "/mixriver/static/js/453.30f0ee23.chunk.js",
+    "static/media/about right.png": "/mixriver/static/media/about right.730160565c435160029a.png",
+    "static/media/blog3.jpg": "/mixriver/static/media/blog3.1dd6c8cca42fb3fe4def.jpg",
+    "static/media/blog2.jpg": "/mixriver/static/media/blog2.2e79dd5c19ab19df489e.jpg",
+    "static/media/blog1.jpg": "/mixriver/static/media/blog1.4a8abe5e665da0603f3f.jpg",
+    "static/media/home img1.jpg": "/mixriver/static/media/home img1.6bd302912fe072fe7126.jpg",
+    "static/media/work digital.jpg": "/mixriver/static/media/work digital.8caf17231e649c349f2c.jpg",
+    "static/media/work label.jpg": "/mixriver/static/media/work label.42d169b0af580a3f734d.jpg",
+    "static/media/work bag.jpg": "/mixriver/static/media/work bag.63dfd2a877dcc797e58b.jpg",
+    "static/media/work bottle.jpg": "/mixriver/static/media/work bottle.b179a4957f85d15ff537.jpg",
+    "static/media/work mobile.jpg": "/mixriver/static/media/work mobile.9c075b3b1769e005e3e3.jpg",
+    "static/media/ab2.png": "/mixriver/static/media/ab2.4901e3c36a04e3a236bf.png",
+    "static/media/ab3.png": "/mixriver/static/media/ab3.d56a1e9f584b254efa6e.png",
+    "static/media/work cd.jpg": "/mixriver/static/media/work cd.00da209cd2a7461c196a.jpg",
+    "index.html": "/mixriver/index.html",
+    "main.e62f7902.css.map": "/mixriver/static/css/main.e62f7902.css.map",
+    "main.4817134d.js.map": "/mixriver/static/js/main.4817134d.js.map",
+    "453.30f0ee23.chunk.js.map": "/mixriver/static/js/453.30f0ee23.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e62f7902.css",
+    "static/js/main.4817134d.js"
+  ]
+}
